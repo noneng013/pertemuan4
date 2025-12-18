@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Biodata</title>
+</head>
+<body>
+
+    <h2>Isi Biodata Anda</h2>
+    <form action="hasil_biodata.php" method="POST">
+        
+        <label for="nama">Nama:</label><br>
+        <input type="text" id="nama" name="nama" required><br><br>
+        
+        <label for="jurusan">Jurusan:</label><br>
+        <input type="text" id="jurusan" name="jurusan" required><br><br>
+        
+        <label for="umur">Umur (tahun):</label><br>
+        <input type="number" id="umur" name="umur" min="1" required><br><br>
+        
+        <input type="submit" value="Kirim Data">
+    </form>
+
+</body>
+</html>
